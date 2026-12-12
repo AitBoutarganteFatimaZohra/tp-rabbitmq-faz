@@ -1,0 +1,15 @@
+server:
+  port: 8201
+
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+faz:
+  rabbit:
+    exchange: faz.etudiant.exchange
+    queue: faz.etudiant.queue
+    routing-key: faz.etudiant.key
